@@ -1,0 +1,1 @@
+Cómo sabemos estos últimos dos años se nos han presentado cambios dramáticos en la vida, el COVID-19 nos ha hecho cambiar la normalidad. Se nos ha obligado cambiar y mejorar nuestras normas de higiene para no poder contraer el virus, por eso se decidió crear un dispensador de gel portátil teniendo de función la activación sin contacto. 
