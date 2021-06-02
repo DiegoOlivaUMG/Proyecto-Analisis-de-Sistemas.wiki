@@ -1,5 +1,5 @@
 **Semana 1: 15/05/2021 - 22/05/2021 **
--Investigación de diversos componentes / 4 Horas
+-Investigación de diversos componentes y sus funcionamientos, compatibilidades e implementaciones / 4 Horas
 -Compra de materiales / 48 horas
 Total = 52 horas
 
