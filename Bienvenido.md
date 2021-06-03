@@ -1,0 +1,4 @@
+En el curso de Análisis de sistemas se  pidió crear un proyecto físico utilizando diferentes una metodología de nuestro gusto. La que se utilizo para el dispensador de gel automático fue la metodología Kanban. 
+
+¿De que trata la metodología Kanban?
+Kanban es un método de gestión de flujo de trabajo para definir, gestionar y mejorar los servicios que ofrecen trabajo de conocimiento. Su objetivo es ayudarlo a visualizar su trabajo, maximizar la eficiencia y mejorar continuamente. Originario de la fabricación, más tarde se convirtió en un territorio reclamado por los equipos de desarrollo de software Agile.
